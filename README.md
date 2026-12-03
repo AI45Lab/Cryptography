@@ -26,6 +26,6 @@ For discussion, contact [yanfanpu@gmail.com](mailto:yanfanpu@gmail.com) or [@Fan
 
 Hao Yan, Yuhang Cao, Yao Tong, Qiaosheng Zhang, Chaochao Lu, Xia Hu, and Bowen Zhou (Shanghai Artificial Intelligence Laboratory).
 
-[Paper (PDF)](matrix-completion/matrix_completion_jmlr.pdf) · [Project notes and acknowledgments](matrix-completion/README.md)
+[Paper (PDF)](matrix-completion/matrix_completion_jmlr.pdf) · [Lean 4 verification package (ZIP)](matrix-completion/matrix_completion_verification.zip) · [Reproduction notes and acknowledgments](matrix-completion/README.md)
 
-The paper proves that nuclear norm minimization exactly recovers a fixed incoherent real rank-$r$ matrix of size $n\times n$ with high probability from $O(\mu nr\log n)$ observations. Appendix B gives a separate minimum-rank identifiability result over finite fields, with an extension to arbitrary fields.
+The paper proves that nuclear norm minimization exactly recovers a fixed incoherent real matrix of rank $r$ and size $n\times n$ with high probability from $O(\mu nr\log n)$ observations. The Lean package covers the real-valued recovery theorem. Appendix B gives a separate minimum-rank identifiability result over finite fields, with an extension to arbitrary fields.
